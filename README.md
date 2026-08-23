@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Chaitanya Sai<br><br>🎓 B.Tech AI & ML Student<br>💻 Java | Python | Full Stack Developer<br>🤖 Aspiring AI Engineer<br>🌱 Founder of The Farm X (Farm to Home)<br>🚀 Currently learning Spring Boot & AI
+👋 Hi, I'm Chaitanya Sai<br><br>🎓 B.Tech AI & ML Student<br>💻 Java | Python | Full Stack Developer<br>🤖 Aspiring AI Engineer<br>🌱 co-Founder of The Farm X (Farm to Home)<br>🚀 Currently learning Spring Boot & AI
 
 
 ## 🌐 Socials:
